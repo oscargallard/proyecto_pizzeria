@@ -48,7 +48,7 @@ body {
   margin: -1px;
 }
 
-/* Container --> para el contenido */
+/* Container */
 .container {
   width: calc(100% - (2 * var(--gap)));
   max-width: var(--container);
@@ -246,7 +246,7 @@ body {
   border-radius: 10px;
   overflow: hidden;
   flex-shrink: 0;
-  background: #fff;
+  background: #EEE;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
 }
 
