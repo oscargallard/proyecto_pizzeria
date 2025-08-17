@@ -1,0 +1,41 @@
+body {
+    background-color: #FEEDB9;
+}
+
+.error-container {
+    text-align: center;
+    padding: 5rem 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.error-code {
+    font-size: 8rem;
+    font-weight: bold;
+    color: #E26352; 
+    margin-bottom: 1rem;
+    line-height: 1;
+}
+
+.error-message {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #9C4438;
+}
+
+.error-description {
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+    color: #765B21;
+}
+
+.error-image {
+    max-width: 300px;
+    margin: 2rem auto;
+    display: block;
+}
+
+.btn.primary {
+    display: inline-block;
+    margin: 0 auto;
+}

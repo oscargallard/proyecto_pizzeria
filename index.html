@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Oscar L. Gallardo">
+  <title>Pizzería Artesanal del Fuego</title>
+  <link rel="shortcut icon" href="./assets/img/favicon.png" type="image/x-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="./assets/css/styles.css">
+
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="logo">
+        <strong>Pizzería Artesanal del Fuego</strong>
+        <img src="./assets/img/favicon.png" alt="Logo" class="logo-icon">
+      </div>
+
+      <!-- Botón menú responsive -->
+      <button class="menu-toggle" aria-label="Abrir menú">
+        <span class="material-icons" aria-hidden="true">menu</span>
+      </button>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nuestra Pizzería</a>
+        <a href="#menu">Menú</a>
+        <a href="#pedido">Pedido Online</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-tools" aria-hidden="false">
+        <span class="material-icons" aria-hidden="true">local_pizza</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- HERO / INICIO -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" role="img" aria-label="Pizza estrella - Margherita">
+        <img src="./assets/img/pizza_portada.png" alt="Pizza casera sobre tabla de madera">
+      </div>
+
+      <div class="hero-copy">
+        <h1 id="hero-title">¡Bienvenidos!</h1>
+        <p class="lead">Probá la auténtica pizza artesanal, hecha con ingredientes frescos y horno de barro.</p>
+
+        <div class="cta-row">
+          <a class="btn primary" href="#menu" role="button">Ver el Menú</a>
+          <a class="btn secondary" href="./assets/html/404.html">
+            ¡Pide ahora!
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="card" aria-labelledby="nosotros-title">
+      <h2 id="nosotros-title">Nuestra Pizzería / Quiénes Somos👩🏽‍🍳</h2>
+      <p>
+        Desde 2018 elaboramos pizzas artesanales con masa madre y cocinadas en horno de barro o industriales.
+        Recetas nacidas del conocimiento de nuestros abuelos italianos, usando ingredientes locales de calidad,
+        para que disfrutes un buen momento entre amigos y seres queridos.
+      </p>
+    </section>
+
+    <!-- MENÚ -->
+    <section id="menu" class="card" aria-labelledby="menu-title">
+      <h2 id="menu-title">Menú</h2>
+      <div class="menu-grid" role="list">
+        <!-- Clásicas -->
+        <div class="menu-column" role="listitem" aria-labelledby="col-clasicas">
+          <h3 id="col-clasicas">Pizzas Clásicas</h3>
+          <article class="menu-item" aria-label="Margarita">
+            <div class="thumbnail"><img src="./assets/img/pizza_margarita.webp" alt="Pizza Margarita"></div>
+            <div class="item-info">
+              <strong class="item-title">Margarita</strong>
+              <div class="item-desc">Tomates, mozzarella fresca, albahaca.</div>
+              <div class="item-meta">$1,200</div>
+              <a class="btn order" href="./assets/html/404.html">Pedir</a>
+            </div>
+          </article>
+          <article class="menu-item" aria-label="Napolitana">
+            <div class="thumbnail"><img src="./assets/img/pizza_napolitana.webp" alt="Pizza Napolitana"></div>
+            <div class="item-info">
+              <strong class="item-title">Napolitana</strong>
+              <div class="item-desc">Salsa de tomate, ajo confitado, orégano y albahaca.</div>
+              <div class="item-meta">$1,300</div>
+              <a class="btn order" href="./assets/html/404.html">Pedir</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Especiales -->
+        <div class="menu-column" role="listitem" aria-labelledby="col-especiales">
+          <h3 id="col-especiales">Especiales de la Casa</h3>
+          <article class="menu-item" aria-label="Fuego BBQ">
+            <div class="thumbnail"><img src="./assets/img/pizza_bbq.jpg" alt="Pizza BBQ"></div>
+            <div class="item-info">
+              <strong class="item-title">Fuego BBQ</strong>
+              <div class="item-desc">Salsa BBQ casera, cebolla caramelizada y mozzarella.</div>
+              <div class="item-meta">$1,500</div>
+              <a class="btn order" href="./assets/html/404.html">Pedir</a>
+            </div>
+          </article>
+          <article class="menu-item" aria-label="Cuatro Quesos">
+            <div class="thumbnail"><img src="./assets/img/pizza_cuatroquesos.webp" alt="Pizza Cuatro Quesos"></div>
+            <div class="item-info">
+              <strong class="item-title">Cuatro Quesos</strong>
+              <div class="item-desc">Mozzarella, parmesano, gorgonzola y provolone.</div>
+              <div class="item-meta">$1,550</div>
+              <a class="btn order" href="./assets/html/404.html">Pedir</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Veganas -->
+        <div class="menu-column" role="listitem" aria-labelledby="col-veganas">
+          <h3 id="col-veganas">Veganas</h3>
+          <article class="menu-item" aria-label="Veggie">
+            <div class="thumbnail"><img src="./assets/img/pizza_vegana.png" alt="Pizza Veggie"></div>
+            <div class="item-info">
+              <strong class="item-title">Veggie</strong>
+              <div class="item-desc">Tomate, verduras asadas, queso vegano.</div>
+              <div class="item-meta">$1,350</div>
+              <a class="btn order" href="./assets/html/404.html">Pedir</a>
+            </div>
+          </article>
+          <article class="menu-item" aria-label="Caprese Veg">
+            <div class="thumbnail"><img src="./assets/img/pizza_aceitunas_negras.jpg" alt="Pizza Caprese Vegana"></div>
+            <div class="item-info">
+              <strong class="item-title">Caprese Veg</strong>
+              <div class="item-desc">Queso vegano, aceitunas negras y crema de anacardo.</div>
+              <div class="item-meta">$1,380</div>
+              <a class="btn order" href="./assets/html/404.html">Pedir</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pedido -->
+    <section id="pedido" class="card split" aria-labelledby="pedido-title">
+      <div>
+        <h2 id="pedido-title">Pedido Online</h2>
+        <p>Para pedidos pequeños, usá el botón "Pedir" de cada pizza. Para eventos grandes, escribinos con detalle su pedido a nuestro email o bien puede llamar al telefono de contacto.</p>
+        <div class="order-info">
+          <h4>Pedido por correo</h4>
+          <p>Enviá tu pedido a <a href="mailto:pedidos@pizzeriadelfuego.com">pedidos@pizzeriadelfuego.com</a> indicando nombre completo, dirección (incluso el barrio) y las cantidad de las pizzas seleccionadas.</p>
+        </div>
+        <div class="contact-quick">
+          <p><span class="material-icons" aria-hidden="true">phone</span> <strong>Teléfono:</strong> (011) 4321-9876</p>
+          <p><span class="material-icons" aria-hidden="true">schedule</span> <strong>Horario:</strong> Lun-Jue 20:00 – 12:00 hs</p>
+          <p><span class="material-icons" aria-hidden="true">schedule</span> <strong>Horario:</strong> Vie-Dom 20:00 – 02:00 hs</p>
+        </div>
+      </div>
+      <aside aria-labelledby="info-title">
+        <h3 id="info-title">Dirección y mapa</h3>
+        <p><span class="material-icons" aria-hidden="true">place</span> Avenida Siempreviva 742, Buenos Aires</p>
+        <div class="map-wrap" aria-hidden="false">
+          <iframe
+            title="Mapa de la ubicación"
+            src="https://www.google.com/maps?q=Avenida+Siempreviva+742,+Buenos+Aires&output=embed"
+            width="100%" height="220" style="border:0;" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="card contact" aria-labelledby="contacto-title">
+      <h2 id="contacto-title">Contacto</h2>
+      <form id="contact-form" action="mailto:info@pizzeriadelfuego.com" method="get" enctype="text/plain" novalidate>
+        <label class="sr-only" for="name">Nombre</label>
+        <input id="name" name="Nombre" type="text" placeholder="Nombre" required>
+        <label class="sr-only" for="email">Correo electrónico</label>
+        <input id="email" name="Email" type="email" placeholder="Correo electrónico" required>
+        <label class="sr-only" for="message">Mensaje</label>
+        <textarea id="message" name="Mensaje" rows="4" placeholder="Mensaje"></textarea>
+        <button class="btn primary" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <small>&copy; 2025 Pizzería Artesanal del Fuego🔥 — Todos los derechos reservados</small>
+    </div>
+  </footer>
+
+  <!-- Script menú hamburguesa -->
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".main-nav");
+    menuToggle.addEventListener("click", () => {
+      nav.classList.toggle("nav-open");
+    });
+  </script>
+</body>
+</html>
